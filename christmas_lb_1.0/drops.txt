@@ -1,0 +1,56 @@
+/*Items*\
+ID=potion,damage=8195,NBTTag=(CustomPotionEffects=#unluckyPotionEffects,display=(Name="$l$6Lucky Potion"))@luck=-1
+type=item,ID=diamond_sword,NBTTag=(ench=[(id=16,lvl=6),(id=20,lvl=10),(id=34,lvl=10)])
+type=item,ID=diamond_pickaxe,NBTTag=(ench=[(id=32,lvl=10),(id=34,lvl=10),(id=35,lvl=7)])
+type=item,ID=diamond_axe,NBTTag=(ench=[(id=35,lvl=6),(id=32,lvl=30),(id=34,lvl=22)])
+type=item,ID=diamond_axe,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$bRobert"))@luck=2
+type=item,ID=diamond_pickaxe,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$bGamingWithJen's Sword"))@luck=1
+type=item,ID=red_flower,amount=6,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$cLucky Poppy"))@luck=-1
+type=item,ID=iron_hoe,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$cNOW FIGHT!"))@luck=1
+type=item,ID=diamond_axe,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$b$2Not Betty"))@luck=2
+type=item,ID=bread,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$l$64 leaf clover, fight!"))@luck=1
+ID=arrow,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$e$lLucky Arrow"))@luck=0
+ID=dirt,NBTTag=(ench=#luckyPickaxeEnchantments,display=(Name="$b$1Dirt for digging."))@luck=1
+type=item,ID=sugar,NBTTag=(ench=#luckySwordEnchantments,display=(Name="$b$3Chew!"))@luck=0
+type=item,ID=sponge,NBTTag=(ench=#luckyPickaxeEnchantments,display=(Name="$b$1Spongebob™"))@luck=1
+type=item,ID=beacon,NBTTag=(display=(Name="$b$7Wet beacon. Happy now?"))@luck=2
+type=item,ID=wooden_hoe,NBTTag=(display=(Name="$b$7Wood you like to hoe?"))@luck=0
+type=item,ID=pumpkin_pie,amount=&rand(4,12),NBTTag=(display=(Name=Human Finger Cheese))@luck=0
+type=item,ID=pumpkin_pie,amount=#rand(4,12),NBTTag=(display=(Name=$6Pig's Milk))@luck=0
+ID=wooden_sword,damage=59,NBTTag=(RepairCost=100,ench=[(id=21,lvl=100)],AttributeModifiers=[(AttributeName="generic.attackDamage",Name="generic.attackDamage",Amount=1000000d,Operation=0,UUIDLeast=894654,UUIDMost=2872)],HideFlags=1,display=(Name="$6One-Shot Wonder",Lore=["$7Looting C"," ","$5$oUse it wisely."]))@chance=0.1@luck=3
+ID=golden_pickaxe,NBTTag=(ench=[(id=32,lvl=20),(id=33,lvl=1)],Unbreakable=true,display=(Name="$6Quarry",Lore=["Break anything with this!"]))@luck=2
+ID=golden_shovel,NBTTag=(ench=[(id=32,lvl=20),(id=33,lvl=1)],Unbreakable=true,display=(Name="$6Digzilla",Lore=["Shovel all your ground away!"]))@luck=2
+ID=golden_axe,NBTTag=(ench=[(id=32,lvl=20),(id=33,lvl=1)],Unbreakable=true,display=(Name="$6Chopzilla",Lore=["Chop the forest with this!"]))@luck=2
+ID=golden_hoe,NBTTag=(Unbreakable=true,display=(Name="$6Infini-Hoe",Lore=["Never stop farming!"]))@luck=2
+ID=lucky:lucky_block_diamond,NBTTag=(Luck=#randPosNeg(-100,100),display=(Name="Test your Luck!")),amount=23@luck=1
+ID=diamond_block@luck=1
+ID=beacon@luck=1
+ID=emerald_block@luck=1
+ID=lucky:lucky_block@luck=-1
+ID=dirt@luck=-1
+ID=beacon,NBTTag=(display=(Name="$bFor #pName"))@luck=2
+ID=sponge,damage=#rand(0,1)@luck=0
+ID=red_flower,NBTTag=(ench=[(id=20,lvl=1)],HideFlags=1,display=(Name="$5Rose's Mom",Lore=["$dHit an yellow flower,","$5to make it die! :("]))@luck=1
+ID=dragon_egg,NBTTag=(ench=[(id=20,lvl=1)],HideFlags=1,display=(Name="$5Enderman's Mom",Lore=["$dHit an cow,","$5to make it poop!"]))@luck=1
+ID=noteblock,amount=#rand(5,20)@luck=0
+ID=gold_block,amount=5@luck=1
+ID=red_flower,damage=0,amount=#rand(0,8)@luck=0
+ID=apple,NBTTag=(ench=[(id=33,lvl=798)])@luck=-1
+ID=cookie,amount=142@luck=0
+ID=golden_apple,damage=1,amount=#rand(2,99),NBTTag=(display=(Name="$cThis is not for #pName"))@luck=1
+ID=clock,NBTTag=(display=(Name="$fYou should not check the time, it will waste some time.:3"))@luck=0
+group(type=message,ID="$cTHIS DROP SHOULD, CAN, AND WILL BE COPY & PASTED INTO OTHER LUCKY BLOCKS!!!!!!";ID=paper,NBTTag=(display=(Name="$cThe Copy & Paste Drop")))@luck=-1
+ID=diamond_block,amount=#rand(12,23)@luck=1
+ID=bedrock,amount=#rand(1,64),NBTTag=(display=(Name="Use this wisely..."))@luck=-1
+ID=golden_carrot,amount=#rand(6,13),NBTTag=(display=(Name="I'm a hot pepper!"),(ench=[(id=16,lvl=3),(id=20,lvl=3)))@luck=1
+
+/*Chests*\
+type=block,ID=chest,tileEntity=(Items=#chestDungeonChest)@luck=1
+type=block,ID=chest,tileEntity=(Items=#chest(contents=[(id=diamond,maxAmount=12,weight=10),(id=iron_ingot,maxAmount=10,weight=6),(id=lucky:lucky_block_chri,maxAmount=25,weight=18),(id=bread,maxAmount=12,weight=46)],maxTotalAmount=6))@luck=1
+type=block,ID=chest,tileEntity=(Items=#chest(contents=[(id=lucky_block_christmas,maxAmount=12,weight=10),(id=diamond_block,maxAmount=10,weight=6),(id=lucky:lucky_block,maxAmount=25,weight=18),(id=bread,maxAmount=12,weight=46)],maxTotalAmount=6))@luck=2
+
+/*Mobs*\
+type=entity,ID=SnowMan,NBTTag=(CustomName="#c#lFrosty the Snowman",CustomNameVisible=true)
+type=command,ID="/tellraw @a {text:"Santa couldn't show up at this moment, but he says hi!"
+group(type=difficulty,ID=hard;type=entity,ID=Skeleton,amount=41,NBTTag=(Equipment=[(id=bow,Count=1,tag=(ench=#luckyBowEnchantments)),(id=diamond_helmet,Count=1,tag=(ench=#luckyHelmetEnchantments)),(id=diamond_chestplate,Count=1,tag=(ench=#luckyChestplateEnchantments)),(id=diamond_leggings,Count=1,tag=(ench=#luckyLeggingsEnchantments)),(id=diamond_boots,Count=1,tag=(ench=#luckyBootsEnchantments))],DropChances=[#randList(0,2)f,#randList(0,2)f,#randList(0,2)f,#randList(0,2)f,#randList(0,2)f],CustomName="$e$lCaptain Cookie's Minion",CustomNameVisible=true))@luck=-2
+group(type=entity,ID=Zombie,amount=120,posOffset=#circleOffset(8,10); \type=entity,ID=Creeper,amount=90,posOffset=#circleOffset(8,10); \type=entity,ID=Skeleton,amount=50,posOffset=#circleOffset(8,10); \type=entity,ID=Spider,amount=20,posOffset=#circleOffset(8,10))

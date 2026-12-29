@@ -1,0 +1,3 @@
+>surface
+type=block,ID=gen_good@chance=337
+type=block,ID=gen_bad@chance=337
